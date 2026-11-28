@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zaza Coaching | Holiday Science & Math Academic Portal</title>
+  <meta name="description" content="Master Science & Math This Holiday — From Just UGX 3,000/Day Online. O-Level Biology, A-Level Mathematics & A-Level Chemistry led by Tr. Ssenyange Julius (Tr. Zaza)." />
+  
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#0F172A',
+              800: '#1E293B',
+              700: '#334155',
+            },
+            emerald: {
+              50: '#ECFDF5',
+              100: '#D1FAE5',
+              400: '#34D399',
+              500: '#10B981',
+              600: '#059669',
+              700: '#047857',
+            },
+            amber: {
+              50: '#FFFBEB',
+              100: '#FEF3C7',
+              400: '#FBBF24',
+              500: '#F59E0B',
+              600: '#D97706',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-emerald-500 selection:text-white">
+
+  <!-- =====================================================================
+       INSTRUCTOR & PAYMENT CONFIGURATION (PRE-CONFIGURED FOR ZAZA COACHING)
+  ====================================================================== -->
+  <script>
+    const PORTAL_CONFIG = {
+      brandName: "Zaza Coaching",
+      instructorName: "Tr. Ssenyange Julius (Tr. Zaza)",
+      registeredAccountName: "Ssenyange Julius",
+      whatsappNumber: "256764455222",
+      whatsappDisplay: "0764 455 222",
+      mtnRaw: "0764455222",
+      mtnDisplay: "0764 455 222",
+      airtelRaw: "0701900522",
+      airtelDisplay: "0701 900 522",
+      programDates: "December 7, 2026 – January 29, 2027",
+      physicalLocation: "Kasangati / Gayaza Rd Station"
+    };
+  </script>
+
+  <!-- Toast Notification Banner (Non-blocking UI alert replacement) -->
+  <div id="toastBanner" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0">
+    <div class="bg-navy-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-3 max-w-sm">
+      <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0"></i>
+      <span id="toastMessage" class="text-sm font-medium">Action completed!</span>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+  ====================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16 sm:h-20">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-navy-900 text-white flex items-center justify-center shadow-md group-hover:bg-emerald-600 transition-colors">
+            <i data-lucide="atom" class="w-6 h-6 text-emerald-400 group-hover:text-white transition-colors"></i>
+          </div>
+          <div>
+            <span class="block font-extrabold text-navy-900 text-base sm:text-lg leading-tight tracking-tight">Zaza Coaching</span>
+            <span class="block text-xs font-semibold text-emerald-600">Tr. Ssenyange Julius (Tr. Zaza)</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+          <a href="#programs" class="hover:text-emerald-600 transition-colors">Programs</a>
+          <a href="#pricing" class="hover:text-emerald-600 transition-colors">Fee Structure</a>
+          <a href="#timetable" class="hover:text-emerald-600 transition-colors">Timetable</a>
+          <a href="#book-slot" class="hover:text-emerald-600 transition-colors">Book & Pay</a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button onclick="copyPortalLink()" title="Share Portal Link" class="p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100 hover:text-navy-900 transition-colors flex items-center gap-1.5 text-xs font-semibold cursor-pointer">
+            <i data-lucide="share-2" class="w-4 h-4 text-emerald-600"></i>
+            <span class="hidden sm:inline">Share Portal Link</span>
+          </button>
+          <a href="#book-slot" class="px-4 sm:px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm shadow-md shadow-emerald-500/20 transition-all active:scale-95 flex items-center gap-1.5">
+            <span>Book Slot</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       1. HERO SECTION
+  ====================================================================== -->
+  <section class="relative overflow-hidden bg-navy-900 text-white pt-12 pb-20 sm:pt-20 sm:pb-28">
+    <!-- Decorative Background Pattern & Glow -->
+    <div class="absolute inset-0 opacity-15" style="background-image: radial-gradient(#10B981 1px, transparent 1px); background-size: 24px 24px;"></div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-emerald-500/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-emerald-400/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <!-- Top Program Dates Badge -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-800/90 border border-slate-700 text-emerald-400 text-xs sm:text-sm font-bold tracking-wide uppercase mb-6 shadow-sm">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        HOLIDAY COACHING PROGRAM • DECEMBER 7, 2026 – JANUARY 29, 2027
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight max-w-4xl mx-auto mb-6">
+        Master Science & Math This Holiday — <span class="text-emerald-400">From Just UGX 3,000/Day</span> Online
+      </h1>
+
+      <!-- Subheadline -->
+      <p class="text-slate-300 text-base sm:text-xl max-w-2xl mx-auto leading-relaxed mb-8">
+        Intensive NCDC competency-based scenario mastery, UNEB past paper drills, and 2-hour live interactive classes in <strong class="text-white">O-Level Biology</strong>, <strong class="text-white">A-Level Mathematics</strong> & <strong class="text-white">A-Level Chemistry</strong> with <strong class="text-emerald-400">Tr. Ssenyange Julius (Tr. Zaza)</strong>.
+      </p>
+
+      <!-- Direct Payment & Contact Pill -->
+      <div class="inline-flex flex-wrap items-center justify-center gap-3 px-4 py-2 rounded-2xl bg-slate-800/80 border border-slate-700/90 text-xs sm:text-sm text-slate-200 mb-9">
+        <span class="flex items-center gap-1.5 font-semibold text-amber-400">
+          <i data-lucide="smartphone" class="w-4 h-4"></i> MTN MoMo / WhatsApp: <strong class="text-white">0764 455 222</strong>
+        </span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="flex items-center gap-1.5 font-semibold text-red-400">
+          <i data-lucide="phone-call" class="w-4 h-4"></i> Airtel Money: <strong class="text-white">0701 900 522</strong>
+        </span>
+      </div>
+
+      <!-- Hero CTA Buttons -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14">
+        <a href="#book-slot" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-base shadow-xl shadow-emerald-500/30 transition-all flex items-center justify-center gap-2">
+          <i data-lucide="calendar-check" class="w-5 h-5"></i>
+          <span>Book Your Holiday Slot Now</span>
+        </a>
+        <a href="#timetable" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold text-base transition-all flex items-center justify-center gap-2">
+          <i data-lucide="clock" class="w-5 h-5 text-emerald-400"></i>
+          <span>View Subject Timetable</span>
+        </a>
+      </div>
+
+      <!-- Quick Stats Bar -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 max-w-4xl mx-auto">
+        <div class="bg-slate-800/70 backdrop-blur border border-slate-700/80 rounded-2xl p-4 text-center">
+          <div class="text-emerald-400 font-extrabold text-lg sm:text-xl">UGX 3,000 / Day</div>
+          <div class="text-slate-400 text-xs sm:text-sm mt-0.5">Live Online Access</div>
+        </div>
+        <div class="bg-slate-800/70 backdrop-blur border border-slate-700/80 rounded-2xl p-4 text-center">
+          <div class="text-white font-extrabold text-lg sm:text-xl">2-Hour Live Classes</div>
+          <div class="text-slate-400 text-xs sm:text-sm mt-0.5">Interactive Q&A + Handouts</div>
+        </div>
+        <div class="bg-slate-800/70 backdrop-blur border border-slate-700/80 rounded-2xl p-4 text-center">
+          <div class="text-emerald-400 font-extrabold text-lg sm:text-xl">NCDC Scenario Focus</div>
+          <div class="text-slate-400 text-xs sm:text-sm mt-0.5">Competency-Based Mastery</div>
+        </div>
+        <div class="bg-slate-800/70 backdrop-blur border border-slate-700/80 rounded-2xl p-4 text-center">
+          <div class="text-white font-extrabold text-lg sm:text-xl">UGX 5,000 / Day</div>
+          <div class="text-slate-400 text-xs sm:text-sm mt-0.5">Kasangati/Gayaza Station</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       2. PROGRAM & CURRICULUM CARDS
+  ====================================================================== -->
+  <section id="programs" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-14">
+      <span class="text-emerald-600 font-bold text-xs uppercase tracking-widest">Academic Tracks</span>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">Zaza Coaching Holiday Programs</h2>
+      <p class="text-slate-600 mt-3 text-sm sm:text-base">
+        Focused 2-hour live online sessions (plus optional physical station sessions near Kasangati/Gayaza Road) designed for complete syllabus clarity and UNEB exam confidence.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Card 1: O-Level Biology -->
+      <div class="bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden group">
+        <div class="p-6 sm:p-8 flex-1">
+          <div class="flex items-center justify-between gap-2 mb-5">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center group-hover:bg-emerald-500 group-hover:text-white transition-colors">
+              <i data-lucide="dna" class="w-6 h-6"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
+              UGX 3,000 / Day Online
+            </span>
+          </div>
+
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-600 mb-1">S.1 – S.4 • Lower Secondary</div>
+          <h3 class="text-xl font-extrabold text-navy-900 mb-3">O-Level Biology</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">
+            NCDC competency-based scenario mastery, practical specimen walkthroughs, and structured diagram scoring guides.
+          </p>
+
+          <ul class="space-y-2.5 text-sm text-slate-700">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>NCDC Competency-Based Scenario Items</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Practical Specimen & Diagram Walkthroughs</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Cell Biology, Transport & Human Physiology</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Digital Scenario Handouts & Marking Guides</span>
+            </li>
+          </ul>
+        </div>
+        <div class="px-6 py-4 bg-slate-50 border-t border-slate-100">
+          <button onclick="preselectSubject('O-Level Biology')" class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-200 font-semibold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer">
+            <span>Select O-Level Biology</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 2: A-Level Mathematics -->
+      <div class="bg-white rounded-3xl border-2 border-emerald-500/40 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden group relative">
+        <div class="p-6 sm:p-8 flex-1">
+          <div class="flex items-center justify-between gap-2 mb-5">
+            <div class="w-12 h-12 rounded-2xl bg-navy-900 text-emerald-400 flex items-center justify-center group-hover:bg-emerald-500 group-hover:text-white transition-colors">
+              <i data-lucide="sigma" class="w-6 h-6"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
+              UGX 3,000 / Day Online
+            </span>
+          </div>
+
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-600 mb-1">S.5 – S.6 • Principal Math</div>
+          <h3 class="text-xl font-extrabold text-navy-900 mb-3">A-Level Mathematics</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">
+            Intensive Pure Math, Mechanics, and Statistics problem-solving drills engineered for speed and accuracy in Paper 1 & 2.
+          </p>
+
+          <ul class="space-y-2.5 text-sm text-slate-700">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Pure Math: Calculus, Vectors & Trigonometry</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Mechanics: Dynamics, Equilibrium & Projectiles</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Probability & Statistical Inference Drills</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>UNEB Past Paper Marking Guide Clinics</span>
+            </li>
+          </ul>
+        </div>
+        <div class="px-6 py-4 bg-slate-50 border-t border-slate-100">
+          <button onclick="preselectSubject('A-Level Mathematics')" class="w-full py-2.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm transition-colors flex items-center justify-center gap-2 shadow-sm cursor-pointer">
+            <span>Select A-Level Math</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 3: A-Level Chemistry -->
+      <div class="bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col overflow-hidden group">
+        <div class="p-6 sm:p-8 flex-1">
+          <div class="flex items-center justify-between gap-2 mb-5">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center group-hover:bg-emerald-500 group-hover:text-white transition-colors">
+              <i data-lucide="flask-conical" class="w-6 h-6"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
+              UGX 3,000 / Day Online
+            </span>
+          </div>
+
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-600 mb-1">S.5 – S.6 • Principal Chem</div>
+          <h3 class="text-xl font-extrabold text-navy-900 mb-3">A-Level Chemistry</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">
+            Step-by-step Physical Chemistry calculations, Organic synthesis pathways, Inorganic trends, and Paper 3 practicals.
+          </p>
+
+          <ul class="space-y-2.5 text-sm text-slate-700">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Physical Chemistry: Equilibria, Kinetics & Energetics</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Organic Synthesis Pathways & Mechanisms</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Inorganic Periodicity & Transition Metals</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Paper 3 Volumetric & Qualitative Walkthroughs</span>
+            </li>
+          </ul>
+        </div>
+        <div class="px-6 py-4 bg-slate-50 border-t border-slate-100">
+          <button onclick="preselectSubject('A-Level Chemistry')" class="w-full py-2.5 px-4 rounded-xl bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-200 font-semibold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer">
+            <span>Select A-Level Chemistry</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       3. CLEAR DAILY & PACKAGE FEE STRUCTURE
+  ====================================================================== -->
+  <section id="pricing" class="py-16 sm:py-24 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-emerald-600 font-bold text-xs uppercase tracking-widest">Affordable & Transparent</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">Daily & Holiday Package Fee Structure</h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          Flexible options per subject so every learner can participate—whether joining day-by-day online or locking in the full 8-week holiday program.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Package 1: Online Daily Pass -->
+        <div class="rounded-3xl border border-slate-200 bg-slate-50/70 p-6 flex flex-col justify-between hover:border-emerald-500 transition-all">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Pay-As-You-Learn</span>
+              <i data-lucide="zap" class="w-5 h-5 text-emerald-500"></i>
+            </div>
+            <h3 class="text-lg font-extrabold text-navy-900">Online Daily Pass</h3>
+            <div class="mt-4 mb-2">
+              <span class="text-3xl font-extrabold text-navy-900">UGX 3,000</span>
+              <span class="text-slate-500 text-xs font-medium">/ day / subject</span>
+            </div>
+            <p class="text-xs text-slate-600 mb-6">2-hour live interactive session + digital scenario handouts & marking guides.</p>
+
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-700 mb-6">
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>2-Hour Live Online Class</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Digital Scenario Handouts</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Official Marking Guides</span>
+              </li>
+            </ul>
+          </div>
+          <button onclick="preselectPlan('daily', 'online')" class="w-full py-2.5 rounded-xl bg-white border border-slate-300 hover:border-navy-900 text-navy-900 font-bold text-xs sm:text-sm transition-colors cursor-pointer">
+            Select Online Daily Pass
+          </button>
+        </div>
+
+        <!-- Package 2: Online Weekly Pass -->
+        <div class="rounded-3xl border-2 border-emerald-500 bg-white p-6 flex flex-col justify-between shadow-lg relative">
+          <div class="absolute -top-3 right-5 px-3 py-0.5 rounded-full bg-emerald-500 text-white text-[11px] font-bold uppercase tracking-wide">
+            Save UGX 1,000
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Most Popular</span>
+              <i data-lucide="calendar-days" class="w-5 h-5 text-emerald-500"></i>
+            </div>
+            <h3 class="text-lg font-extrabold text-navy-900">Online Weekly Pass</h3>
+            <div class="mt-4 mb-2">
+              <span class="text-3xl font-extrabold text-navy-900">UGX 14,000</span>
+              <span class="text-slate-500 text-xs font-medium">/ week (5 days)</span>
+            </div>
+            <p class="text-xs text-slate-600 mb-6">5 consecutive Monday–Friday live classes with full weekly handouts.</p>
+
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-700 mb-6">
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>5 Live Sessions (10 Hours)</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>All Weekly PDF Handouts</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Marked Weekend Practice Set</span>
+              </li>
+            </ul>
+          </div>
+          <button onclick="preselectPlan('weekly', 'online')" class="w-full py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm transition-colors shadow-sm cursor-pointer">
+            Select Weekly Pass
+          </button>
+        </div>
+
+        <!-- Package 3: Online Full Holiday Pass -->
+        <div class="rounded-3xl border border-navy-800 bg-navy-900 text-white p-6 flex flex-col justify-between shadow-lg relative">
+          <div class="absolute -top-3 right-5 px-3 py-0.5 rounded-full bg-emerald-400 text-navy-900 text-[11px] font-extrabold uppercase tracking-wide">
+            Save UGX 20,000
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">8 Weeks • 40 Days</span>
+              <i data-lucide="award" class="w-5 h-5 text-emerald-400"></i>
+            </div>
+            <h3 class="text-lg font-extrabold text-white">Online Full Holiday Pass</h3>
+            <div class="mt-4 mb-2">
+              <span class="text-3xl font-extrabold text-emerald-400">UGX 100,000</span>
+              <span class="text-slate-400 text-xs font-medium">/ 8 wks / subject</span>
+            </div>
+            <p class="text-xs text-slate-300 mb-6">Full Dec 7, 2026 – Jan 29, 2027 coverage (all 40 live days).</p>
+
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-200 mb-6">
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+                <span>All 40 Live Holiday Sessions</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+                <span>Complete Digital Notes Library</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+                <span>End-of-Holiday Marked Mock</span>
+              </li>
+            </ul>
+          </div>
+          <button onclick="preselectPlan('full', 'online')" class="w-full py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-900 font-extrabold text-xs sm:text-sm transition-colors cursor-pointer">
+            Select Full Holiday Pass
+          </button>
+        </div>
+
+        <!-- Package 4: Optional Physical Station Pass -->
+        <div class="rounded-3xl border border-slate-200 bg-slate-50/70 p-6 flex flex-col justify-between hover:border-emerald-500 transition-all">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-500">In-Person Station</span>
+              <i data-lucide="map-pin" class="w-5 h-5 text-emerald-600"></i>
+            </div>
+            <h3 class="text-lg font-extrabold text-navy-900">Physical Station Pass</h3>
+            <div class="mt-4 mb-2">
+              <span class="text-3xl font-extrabold text-navy-900">UGX 5,000</span>
+              <span class="text-slate-500 text-xs font-medium">/ day / subject</span>
+            </div>
+            <p class="text-xs text-slate-600 mb-6">In-person small group coaching near Kasangati / Gayaza Rd.</p>
+
+            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-700 mb-6">
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Kasangati / Gayaza Rd Station</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Face-to-Face Practical Guidance</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i data-lucide="check" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <span>Printed Handouts & Script Review</span>
+              </li>
+            </ul>
+          </div>
+          <button onclick="preselectPlan('daily', 'physical')" class="w-full py-2.5 rounded-xl bg-white border border-slate-300 hover:border-navy-900 text-navy-900 font-bold text-xs sm:text-sm transition-colors cursor-pointer">
+            Select Physical Station
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. INTERACTIVE TIMETABLE (FILTERABLE BY SUBJECT)
+  ====================================================================== -->
+  <section id="timetable" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <span class="text-emerald-600 font-bold text-xs uppercase tracking-widest">Live Session Schedule</span>
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">Interactive Holiday Timetable</h2>
+      <p class="text-slate-600 mt-3 text-sm sm:text-base">
+        Filter by subject below to view daily live session windows (Monday – Friday, Dec 7, 2026 – Jan 29, 2027).
+      </p>
+    </div>
+
+    <!-- Subject Filter Tabs -->
+    <div class="flex flex-wrap items-center justify-center gap-2.5 mb-8">
+      <button onclick="filterTimetable('all', this)" class="timetable-tab px-5 py-2.5 rounded-xl bg-navy-900 text-white font-bold text-xs sm:text-sm shadow-sm transition-all cursor-pointer">
+        All Subjects
+      </button>
+      <button onclick="filterTimetable('O-Level Biology', this)" class="timetable-tab px-5 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 hover:border-emerald-500 font-bold text-xs sm:text-sm transition-all cursor-pointer">
+        O-Level Biology
+      </button>
+      <button onclick="filterTimetable('A-Level Mathematics', this)" class="timetable-tab px-5 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 hover:border-emerald-500 font-bold text-xs sm:text-sm transition-all cursor-pointer">
+        A-Level Mathematics
+      </button>
+      <button onclick="filterTimetable('A-Level Chemistry', this)" class="timetable-tab px-5 py-2.5 rounded-xl bg-white border border-slate-200 text-slate-700 hover:border-emerald-500 font-bold text-xs sm:text-sm transition-all cursor-pointer">
+        A-Level Chemistry
+      </button>
+    </div>
+
+    <!-- Timetable Cards Grid -->
+    <div id="timetableGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- O-Level Biology Slot -->
+      <div data-subject="O-Level Biology" class="timetable-card bg-white rounded-3xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-extrabold">O-Level Biology</span>
+            <span class="text-xs font-bold text-slate-500">S.1 – S.4</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy-900 mb-2">Morning Live Clinic (2 Hours)</h3>
+          <div class="space-y-2 text-sm text-slate-600 mb-5">
+            <div class="flex items-center gap-2">
+              <i data-lucide="clock" class="w-4 h-4 text-emerald-500"></i>
+              <span class="font-semibold text-navy-900">09:00 AM – 11:00 AM (Mon – Fri)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="video" class="w-4 h-4 text-emerald-500"></i>
+              <span>Zoom / Google Meet + Kasangati Station</span>
+            </div>
+            <div class="flex items-start gap-2">
+              <i data-lucide="book-open-check" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Focus: NCDC Scenario Items, Practical Diagrams & Physiology</span>
+            </div>
+          </div>
+        </div>
+        <button onclick="preselectSubject('O-Level Biology')" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-emerald-500 text-navy-900 hover:text-white font-bold text-xs transition-colors cursor-pointer">
+          Book O-Level Biology Slot
+        </button>
+      </div>
+
+      <!-- A-Level Mathematics Slot -->
+      <div data-subject="A-Level Mathematics" class="timetable-card bg-white rounded-3xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-navy-900 text-emerald-400 text-xs font-extrabold">A-Level Mathematics</span>
+            <span class="text-xs font-bold text-slate-500">S.5 – S.6</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy-900 mb-2">Afternoon Live Clinic (2 Hours)</h3>
+          <div class="space-y-2 text-sm text-slate-600 mb-5">
+            <div class="flex items-center gap-2">
+              <i data-lucide="clock" class="w-4 h-4 text-emerald-500"></i>
+              <span class="font-semibold text-navy-900">02:00 PM – 04:00 PM (Mon – Fri)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="video" class="w-4 h-4 text-emerald-500"></i>
+              <span>Zoom / Google Meet + Kasangati Station</span>
+            </div>
+            <div class="flex items-start gap-2">
+              <i data-lucide="book-open-check" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Focus: Pure Math, Mechanics & Statistics Past Paper Drills</span>
+            </div>
+          </div>
+        </div>
+        <button onclick="preselectSubject('A-Level Mathematics')" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-emerald-500 text-navy-900 hover:text-white font-bold text-xs transition-colors cursor-pointer">
+          Book A-Level Math Slot
+        </button>
+      </div>
+
+      <!-- A-Level Chemistry Slot -->
+      <div data-subject="A-Level Chemistry" class="timetable-card bg-white rounded-3xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-extrabold">A-Level Chemistry</span>
+            <span class="text-xs font-bold text-slate-500">S.5 – S.6</span>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy-900 mb-2">Evening Live Clinic (2 Hours)</h3>
+          <div class="space-y-2 text-sm text-slate-600 mb-5">
+            <div class="flex items-center gap-2">
+              <i data-lucide="clock" class="w-4 h-4 text-emerald-500"></i>
+              <span class="font-semibold text-navy-900">07:00 PM – 09:00 PM (Mon – Fri)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="video" class="w-4 h-4 text-emerald-500"></i>
+              <span>Zoom / Google Meet + Kasangati Station</span>
+            </div>
+            <div class="flex items-start gap-2">
+              <i data-lucide="book-open-check" class="w-4 h-4 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Focus: Physical Equilibria, Organic Synthesis & Paper 3</span>
+            </div>
+          </div>
+        </div>
+        <button onclick="preselectSubject('A-Level Chemistry')" class="w-full py-2.5 rounded-xl bg-slate-100 hover:bg-emerald-500 text-navy-900 hover:text-white font-bold text-xs transition-colors cursor-pointer">
+          Book A-Level Chemistry Slot
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. INTERACTIVE BOOKING & INSTANT FEE CALCULATOR
+  ====================================================================== -->
+  <section id="book-slot" class="py-16 sm:py-24 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-emerald-600 font-bold text-xs uppercase tracking-widest">Instant Enrollment</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">Student Booking & Fee Calculator</h2>
+        <p class="text-slate-600 mt-3 text-sm sm:text-base">
+          Select your subjects, mode, and duration below. Your exact UGX fee updates in real time and generates a printable receipt + pre-filled WhatsApp booking message.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Column: Booking Form (7 cols) -->
+        <form id="bookingForm" onsubmit="handleBookingSubmit(event)" class="lg:col-span-7 bg-slate-50/70 rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-6">
+          
+          <!-- Student Name & Parent/Student Phone -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="studentName" class="block text-sm font-bold text-navy-900 mb-1.5">Student Full Name *</label>
+              <input type="text" id="studentName" required placeholder="e.g., Namukasa Sarah"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 outline-none text-sm transition-all" />
+            </div>
+
+            <div>
+              <label for="whatsappPhone" class="block text-sm font-bold text-navy-900 mb-1.5">Parent / Student Phone *</label>
+              <input type="tel" id="whatsappPhone" required placeholder="e.g., 0772 123 456"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 outline-none text-sm transition-all" />
+            </div>
+          </div>
+
+          <!-- Class/Level & Preferred Start Date -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="studentClass" class="block text-sm font-bold text-navy-900 mb-1.5">Class / Level (S.1 – S.6) *</label>
+              <select id="studentClass" required
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 outline-none text-sm transition-all">
+                <option value="S.1">Senior One (S.1)</option>
+                <option value="S.2">Senior Two (S.2)</option>
+                <option value="S.3">Senior Three (S.3)</option>
+                <option value="S.4" selected>Senior Four (S.4 Candidate)</option>
+                <option value="S.5">Senior Five (S.5)</option>
+                <option value="S.6">Senior Six (S.6 Candidate)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="startDate" class="block text-sm font-bold text-navy-900 mb-1.5">Preferred Start Date *</label>
+              <input type="date" id="startDate" value="2026-12-07" min="2026-12-07" max="2027-01-29" required
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 outline-none text-sm transition-all" />
+            </div>
+          </div>
+
+          <!-- Subject Selection Checkboxes -->
+          <div>
+            <label class="block text-sm font-bold text-navy-900 mb-2">Select Subject(s) * <span class="text-xs font-normal text-slate-500">(Check one or more)</span></label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <label class="cursor-pointer relative">
+                <input type="checkbox" name="subjects" value="O-Level Biology" checked onchange="calculateTotal()" class="peer sr-only" />
+                <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-white peer-checked:border-emerald-500 peer-checked:bg-emerald-50/70 transition-all flex items-center gap-3">
+                  <div class="w-5 h-5 rounded-md border border-slate-300 peer-checked:bg-emerald-500 flex items-center justify-center text-white shrink-0">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs font-extrabold text-navy-900">O-Level Biology</div>
+                    <div class="text-[11px] text-slate-500">09:00 AM – 11:00 AM</div>
+                  </div>
+                </div>
+              </label>
+
+              <label class="cursor-pointer relative">
+                <input type="checkbox" name="subjects" value="A-Level Mathematics" onchange="calculateTotal()" class="peer sr-only" />
+                <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-white peer-checked:border-emerald-500 peer-checked:bg-emerald-50/70 transition-all flex items-center gap-3">
+                  <div class="w-5 h-5 rounded-md border border-slate-300 peer-checked:bg-emerald-500 flex items-center justify-center text-white shrink-0">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs font-extrabold text-navy-900">A-Level Math</div>
+                    <div class="text-[11px] text-slate-500">02:00 PM – 04:00 PM</div>
+                  </div>
+                </div>
+              </label>
+
+              <label class="cursor-pointer relative">
+                <input type="checkbox" name="subjects" value="A-Level Chemistry" onchange="calculateTotal()" class="peer sr-only" />
+                <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-white peer-checked:border-emerald-500 peer-checked:bg-emerald-50/70 transition-all flex items-center gap-3">
+                  <div class="w-5 h-5 rounded-md border border-slate-300 peer-checked:bg-emerald-500 flex items-center justify-center text-white shrink-0">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs font-extrabold text-navy-900">A-Level Chem</div>
+                    <div class="text-[11px] text-slate-500">07:00 PM – 09:00 PM</div>
+                  </div>
+                </div>
+              </label>
+            </div>
+            <p id="subjectError" class="hidden text-xs text-red-600 font-semibold mt-1.5">Please select at least one subject.</p>
+          </div>
+
+          <!-- Mode of Learning -->
+          <div>
+            <label class="block text-sm font-bold text-navy-900 mb-2">Mode of Learning *</label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="learningMode" value="online" checked onchange="calculateTotal()" class="peer sr-only" />
+                <div class="p-4 rounded-2xl border-2 border-slate-200 bg-white peer-checked:border-emerald-500 peer-checked:bg-emerald-50/70 transition-all">
+                  <div class="flex items-center justify-between">
+                    <span class="font-extrabold text-sm text-navy-900">Online Live</span>
+                    <span class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-[11px] font-bold">UGX 3,000 / day</span>
+                  </div>
+                  <p class="text-xs text-slate-500 mt-1">Zoom / Google Meet + Digital Handouts</p>
+                </div>
+              </label>
+
+              <label class="cursor-pointer">
+                <input type="radio" name="learningMode" value="physical" onchange="calculateTotal()" class="peer sr-only" />
+                <div class="p-4 rounded-2xl border-2 border-slate-200 bg-white peer-checked:border-emerald-500 peer-checked:bg-emerald-50/70 transition-all">
+                  <div class="flex items-center justify-between">
+                    <span class="font-extrabold text-sm text-navy-900">Physical Station</span>
+                    <span class="px-2 py-0.5 rounded-md bg-slate-200 text-slate-800 text-[11px] font-bold">UGX 5,000 / day</span>
+                  </div>
+                  <p class="text-xs text-slate-500 mt-1">Near Kasangati / Gayaza Rd</p>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Duration / Package Selection -->
+          <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200 space-y-4">
+            <div>
+              <label for="planType" class="block text-sm font-bold text-navy-900 mb-1.5">Duration / Package *</label>
+              <select id="planType" onchange="toggleCustomDays(); calculateTotal();"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-emerald-500 outline-none text-sm bg-white font-medium">
+                <option value="daily" selected>1 Day Pass (UGX 3,000 Online / UGX 5,000 Physical)</option>
+                <option value="custom">Custom Number of Days (2 – 39 Days)</option>
+                <option value="weekly">Weekly Pass (5 Days • UGX 14,000 Online / UGX 25,000 Physical)</option>
+                <option value="full">Full Holiday Pass (8 Weeks / 40 Days • UGX 100,000 Online / UGX 200,000 Physical)</option>
+              </select>
+            </div>
+
+            <!-- Custom Days Input (Shown when 'custom' is chosen) -->
+            <div id="customDaysContainer" class="hidden pt-1">
+              <div class="flex items-center justify-between text-xs font-bold text-navy-900 mb-2">
+                <span>Select Number of Days:</span>
+                <span id="customDaysLabel" class="px-2.5 py-1 rounded-lg bg-emerald-500 text-white">3 Days</span>
+              </div>
+              <input type="range" id="customDaysRange" min="2" max="39" value="3" oninput="syncDaysInput(this.value)"
+                class="w-full accent-emerald-500 cursor-pointer" />
+              <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                <span>2 Days</span>
+                <span>20 Days</span>
+                <span>39 Days</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="pt-1">
+            <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <span>Confirm & Send Booking on WhatsApp</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Right Column: Real-Time Fee Estimator & Mobile Money Copy Cards (5 cols) -->
+        <div class="lg:col-span-5 space-y-6 lg:sticky lg:top-24">
+          <!-- Live Fee Estimator Card -->
+          <div class="bg-navy-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-800">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-5">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Real-Time Cost Breakdown</span>
+                <h3 class="text-lg font-extrabold mt-0.5">Booking Summary</h3>
+              </div>
+              <div class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center text-emerald-400">
+                <i data-lucide="calculator" class="w-5 h-5"></i>
+              </div>
+            </div>
+
+            <!-- Dynamic Breakdown Rows -->
+            <div class="space-y-3 text-sm border-b border-slate-800 pb-5 mb-5">
+              <div class="flex justify-between items-start gap-2">
+                <span class="text-slate-400">Subject(s):</span>
+                <span id="summarySubjects" class="font-semibold text-right text-white">O-Level Biology (1)</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-slate-400">Mode:</span>
+                <span id="summaryMode" class="font-semibold text-emerald-400">Online Live</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-slate-400">Duration / Package:</span>
+                <span id="summaryPlan" class="font-semibold text-white">1 Day Pass</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-slate-400">Rate per Subject:</span>
+                <span id="summaryRate" class="font-semibold text-slate-200">UGX 3,000</span>
+              </div>
+            </div>
+
+            <!-- Total Amount -->
+            <div class="flex items-baseline justify-between mb-2">
+              <span class="text-sm font-bold text-slate-300">Total Payable Fee:</span>
+              <span id="summaryTotal" class="text-3xl sm:text-4xl font-extrabold text-emerald-400">UGX 3,000</span>
+            </div>
+            <p id="summarySavingsNote" class="text-xs text-slate-400 font-medium text-right">
+              Standard daily rate: UGX 3,000 per subject
+            </p>
+          </div>
+
+          <!-- Mobile Money Payment Instructions with Copy-to-Clipboard Buttons -->
+          <div class="bg-slate-50 rounded-3xl border border-slate-200 p-6 shadow-sm">
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                  <i data-lucide="wallet" class="w-4 h-4"></i>
+                </div>
+                <h4 class="font-extrabold text-navy-900 text-sm">Mobile Money Payment Numbers</h4>
+              </div>
+              <span class="text-[11px] font-bold text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-full">Ssenyange Julius</span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              Send your fee via MTN MoMo or Airtel Money (Registered Name: <strong>Ssenyange Julius</strong>), then confirm your booking on WhatsApp (<strong class="text-navy-900">0764 455 222</strong>) to receive your live class link.
+            </p>
+
+            <div class="space-y-3">
+              <!-- MTN MoMo Card -->
+              <div class="p-3.5 rounded-2xl bg-amber-50 border border-amber-200 flex items-center justify-between gap-3">
+                <div>
+                  <div class="flex items-center gap-1.5">
+                    <span class="px-1.5 py-0.5 rounded bg-amber-400 text-navy-900 font-extrabold text-[10px]">MTN MoMo</span>
+                    <span class="text-xs font-bold text-amber-950">Ssenyange Julius</span>
+                  </div>
+                  <div class="text-base font-extrabold text-navy-900 tracking-wide mt-1">0764 455 222</div>
+                </div>
+                <button type="button" onclick="copyTextToClipboard('0764455222', 'MTN number 0764 455 222 copied!')"
+                  class="px-3 py-2 rounded-xl bg-white hover:bg-amber-400 text-navy-900 border border-amber-300 font-bold text-xs flex items-center gap-1.5 transition-colors shrink-0 cursor-pointer">
+                  <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                  <span>Copy</span>
+                </button>
+              </div>
+
+              <!-- Airtel Money Card -->
+              <div class="p-3.5 rounded-2xl bg-red-50 border border-red-200 flex items-center justify-between gap-3">
+                <div>
+                  <div class="flex items-center gap-1.5">
+                    <span class="px-1.5 py-0.5 rounded bg-red-600 text-white font-extrabold text-[10px]">AIRTEL MONEY</span>
+                    <span class="text-xs font-bold text-red-950">Ssenyange Julius</span>
+                  </div>
+                  <div class="text-base font-extrabold text-navy-900 tracking-wide mt-1">0701 900 522</div>
+                </div>
+                <button type="button" onclick="copyTextToClipboard('0701900522', 'Airtel number 0701 900 522 copied!')"
+                  class="px-3 py-2 rounded-xl bg-white hover:bg-red-600 hover:text-white text-navy-900 border border-red-300 font-bold text-xs flex items-center gap-1.5 transition-colors shrink-0 cursor-pointer">
+                  <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. FOOTER WITH PAYMENT DETAILS & SHARE-LINK BUTTON
+  ====================================================================== -->
+  <footer class="bg-navy-900 text-slate-300 py-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-slate-800">
+        <div>
+          <div class="flex items-center gap-2.5 text-white font-extrabold text-lg">
+            <i data-lucide="atom" class="w-6 h-6 text-emerald-400"></i>
+            <span>Zaza Coaching</span>
+          </div>
+          <p class="text-xs text-slate-400 mt-1.5">
+            Facilitator: <strong class="text-slate-200">Tr. Ssenyange Julius (Tr. Zaza)</strong> • Holiday Program: December 7, 2026 – January 29, 2027
+          </p>
+          <p class="text-xs text-slate-400 mt-1">
+            WhatsApp & MTN MoMo: <strong class="text-emerald-400">0764 455 222</strong> • Airtel Money: <strong class="text-emerald-400">0701 900 522</strong> (Registered: Ssenyange Julius)
+          </p>
+        </div>
+
+        <button onclick="copyPortalLink()" class="px-5 py-3 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm shadow-lg transition-all flex items-center gap-2 cursor-pointer">
+          <i data-lucide="link" class="w-4 h-4"></i>
+          <span>Copy Zaza Coaching Link to Share</span>
+        </button>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+        <p>&copy; 2026 Zaza Coaching • Tr. Ssenyange Julius. All rights reserved.</p>
+        <div class="flex items-center gap-5">
+          <a href="#programs" class="hover:text-slate-300">Programs</a>
+          <a href="#pricing" class="hover:text-slate-300">Fee Structure</a>
+          <a href="#timetable" class="hover:text-slate-300">Timetable</a>
+          <a href="#book-slot" class="hover:text-slate-300">Book Slot</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       PRINTABLE / DOWNLOADABLE BOOKING RECEIPT MODAL
+  ====================================================================== -->
+  <div id="confirmationModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-900/80 backdrop-blur-sm p-4">
+    <div id="printableReceiptCard" class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200 transform transition-all max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
+            <i data-lucide="check-circle-2" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="text-lg font-extrabold text-navy-900">Zaza Coaching Booking Receipt</h3>
+            <p class="text-xs text-slate-500">Booking Ref ID: <span id="modalRefId" class="font-mono font-bold text-emerald-700">ZAZA-2026-0000</span></p>
+          </div>
+        </div>
+        <button onclick="closeModal()" class="p-2 rounded-xl text-slate-400 hover:bg-slate-100 hover:text-navy-900 cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Receipt Details Box -->
+      <div class="bg-slate-50 rounded-2xl border border-slate-200 p-4 mb-4">
+        <pre id="modalReceiptText" class="text-xs font-mono text-slate-800 whitespace-pre-wrap leading-relaxed"></pre>
+      </div>
+
+      <!-- Payment Reminder Inside Modal -->
+      <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-950 mb-5 space-y-1">
+        <div class="font-extrabold">Mobile Money Payment Details (Ssenyange Julius):</div>
+        <div>• MTN MoMo: <strong>0764 455 222</strong></div>
+        <div>• Airtel Money: <strong>0701 900 522</strong></div>
+      </div>
+
+      <!-- Modal Action Buttons -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+        <a id="modalWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer"
+          class="sm:col-span-3 py-3.5 px-5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm text-center shadow-md flex items-center justify-center gap-2">
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span>Open WhatsApp (0764 455 222) & Send</span>
+        </a>
+        <button type="button" onclick="copyModalReceipt()" class="py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 font-bold text-xs flex items-center justify-center gap-1.5 cursor-pointer">
+          <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+          <span>Copy Slip</span>
+        </button>
+        <button type="button" onclick="downloadReceiptTxt()" class="py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 font-bold text-xs flex items-center justify-center gap-1.5 cursor-pointer">
+          <i data-lucide="download" class="w-3.5 h-3.5"></i>
+          <span>Download</span>
+        </button>
+        <button type="button" onclick="window.print()" class="py-2.5 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 font-bold text-xs flex items-center justify-center gap-1.5 cursor-pointer">
+          <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+          <span>Print</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       PORTAL JAVASCRIPT LOGIC (ZERO BACKEND DEPENDENCIES)
+  ====================================================================== -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    document.addEventListener('DOMContentLoaded', () => {
+      calculateTotal();
+    });
+
+    // Helper: Format UGX currency
+    function formatUGX(amount) {
+      return 'UGX ' + amount.toLocaleString('en-UG');
+    }
+
+    // Helper: Non-blocking Toast Banner
+    let toastTimeout;
+    function showToast(msg) {
+      const banner = document.getElementById('toastBanner');
+      const text = document.getElementById('toastMessage');
+      text.textContent = msg;
+      banner.classList.remove('hidden');
+      setTimeout(() => {
+        banner.classList.remove('translate-y-4', 'opacity-0');
+      }, 10);
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add('translate-y-4', 'opacity-0');
+        setTimeout(() => banner.classList.add('hidden'), 300);
+      }, 3500);
+    }
+
+    // Helper: Copy text using execCommand for reliable iFrame/Mobile support
+    function copyTextToClipboard(text, successMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        showToast('Could not copy automatically. Please select and copy manually.');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Copy Portal Link for WhatsApp Sharing
+    function copyPortalLink() {
+      const shareUrl = window.location.href;
+      const shareText =
+        `📚 *Zaza Coaching — Holiday Science & Math Program*\n` +
+        `📅 Dates: Dec 7, 2026 – Jan 29, 2027\n` +
+        `👨‍🏫 Tutor: Tr. Ssenyange Julius (Tr. Zaza)\n` +
+        `✅ O-Level Biology | A-Level Mathematics | A-Level Chemistry\n` +
+        `💰 From just UGX 3,000/day online!\n\n` +
+        `Book your slot & view timetable here: ${shareUrl}`;
+      copyTextToClipboard(shareText, 'Zaza Coaching invite & link copied! Ready to paste on WhatsApp.');
+    }
+
+    // Filter Interactive Timetable by Subject
+    function filterTimetable(subject, btnEl) {
+      // Update active button styling
+      document.querySelectorAll('.timetable-tab').forEach(tab => {
+        tab.classList.remove('bg-navy-900', 'text-white', 'shadow-sm');
+        tab.classList.add('bg-white', 'border', 'border-slate-200', 'text-slate-700');
+      });
+      btnEl.classList.remove('bg-white', 'border', 'border-slate-200', 'text-slate-700');
+      btnEl.classList.add('bg-navy-900', 'text-white', 'shadow-sm');
+
+      // Filter cards
+      document.querySelectorAll('.timetable-card').forEach(card => {
+        if (subject === 'all' || card.getAttribute('data-subject') === subject) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Preselect Subject from Cards/Timetable
+    function preselectSubject(subjectName) {
+      const checkboxes = document.querySelectorAll('input[name="subjects"]');
+      checkboxes.forEach(cb => {
+        if (cb.value === subjectName) cb.checked = true;
+      });
+      calculateTotal();
+      document.getElementById('book-slot').scrollIntoView({ behavior: 'smooth' });
+      showToast(`${subjectName} selected in your booking!`);
+    }
+
+    // Preselect Plan & Mode from Pricing Cards
+    function preselectPlan(planValue, modeValue) {
+      document.getElementById('planType').value = planValue;
+      const modeRadio = document.querySelector(`input[name="learningMode"][value="${modeValue}"]`);
+      if (modeRadio) modeRadio.checked = true;
+      toggleCustomDays();
+      calculateTotal();
+      document.getElementById('book-slot').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Toggle Custom Days Slider
+    function toggleCustomDays() {
+      const planType = document.getElementById('planType').value;
+      const container = document.getElementById('customDaysContainer');
+      if (planType === 'custom') {
+        container.classList.remove('hidden');
+      } else {
+        container.classList.add('hidden');
+      }
+    }
+
+    // Sync Custom Days Slider Label
+    function syncDaysInput(val) {
+      document.getElementById('customDaysLabel').textContent = `${val} Days`;
+      calculateTotal();
+    }
+
+    // Real-Time UGX Fee Calculator
+    function calculateTotal() {
+      const selectedCheckboxes = Array.from(document.querySelectorAll('input[name="subjects"]:checked'));
+      const subjectCount = selectedCheckboxes.length;
+      const subjectNames = selectedCheckboxes.map(cb => cb.value);
+
+      const mode = document.querySelector('input[name="learningMode"]:checked').value;
+      const planType = document.getElementById('planType').value;
+      const customDays = parseInt(document.getElementById('customDaysRange').value, 10) || 3;
+
+      let ratePerSubject = 0;
+      let planLabel = '';
+      let savingsNote = '';
+
+      if (mode === 'online') {
+        if (planType === 'daily') {
+          ratePerSubject = 3000;
+          planLabel = '1 Day Pass (Online)';
+          savingsNote = 'Standard online rate: UGX 3,000/day per subject';
+        } else if (planType === 'custom') {
+          ratePerSubject = 3000 * customDays;
+          planLabel = `Custom (${customDays} Days Online)`;
+          savingsNote = `${customDays} days × UGX 3,000/day per subject`;
+        } else if (planType === 'weekly') {
+          ratePerSubject = 14000;
+          planLabel = 'Weekly Pass (5 Days Online)';
+          savingsNote = subjectCount > 0 ? `Includes UGX ${(1000 * subjectCount).toLocaleString('en-UG')} weekly savings!` : '';
+        } else if (planType === 'full') {
+          ratePerSubject = 100000;
+          planLabel = 'Full Holiday Pass (8 Weeks / 40 Days)';
+          savingsNote = subjectCount > 0 ? `You save UGX ${(20000 * subjectCount).toLocaleString('en-UG')} vs daily rate!` : '';
+        }
+      } else {
+        // Optional Physical Station (Kasangati / Gayaza Rd) @ UGX 5,000 / day
+        if (planType === 'daily') {
+          ratePerSubject = 5000;
+          planLabel = '1 Day Pass (Physical Station)';
+          savingsNote = 'Kasangati / Gayaza Rd station: UGX 5,000/day';
+        } else if (planType === 'custom') {
+          ratePerSubject = 5000 * customDays;
+          planLabel = `Custom (${customDays} Days Physical)`;
+          savingsNote = `${customDays} days × UGX 5,000/day per subject`;
+        } else if (planType === 'weekly') {
+          ratePerSubject = 25000;
+          planLabel = 'Weekly Pass (5 Days Physical)';
+          savingsNote = '5 days × UGX 5,000/day at Kasangati / Gayaza Rd';
+        } else if (planType === 'full') {
+          ratePerSubject = 200000;
+          planLabel = 'Full Holiday Pass (40 Days Physical)';
+          savingsNote = 'Full 8-week physical station access';
+        }
+      }
+
+      const totalFee = ratePerSubject * subjectCount;
+
+      // Update Summary Card UI
+      document.getElementById('summarySubjects').textContent = subjectCount > 0 
+        ? `${subjectNames.join(', ')} (${subjectCount})` 
+        : 'None selected';
+      document.getElementById('summaryMode').textContent = mode === 'online' ? 'Online Live' : 'Physical Station';
+      document.getElementById('summaryPlan').textContent = planLabel;
+      document.getElementById('summaryRate').textContent = formatUGX(ratePerSubject);
+      document.getElementById('summaryTotal').textContent = formatUGX(totalFee);
+      document.getElementById('summarySavingsNote').textContent = savingsNote;
+
+      // Validation message
+      const errEl = document.getElementById('subjectError');
+      if (subjectCount === 0) {
+        errEl.classList.remove('hidden');
+      } else {
+        errEl.classList.add('hidden');
+      }
+
+      return {
+        subjectCount,
+        subjectNames,
+        modeLabel: mode === 'online' ? 'Online Live (UGX 3,000/day)' : 'Physical Station — Kasangati/Gayaza Rd (UGX 5,000/day)',
+        planLabel,
+        totalFee
+      };
+    }
+
+    // Build Formatted Booking Slip Text
+    function buildBookingReceipt(refId) {
+      const calc = calculateTotal();
+      const studentName = document.getElementById('studentName').value.trim() || 'Student';
+      const studentClass = document.getElementById('studentClass').value;
+      const startDate = document.getElementById('startDate').value || '2026-12-07';
+      const whatsappPhone = document.getElementById('whatsappPhone').value.trim() || 'Not provided';
+
+      return (
+        `*ZAZA COACHING — HOLIDAY BOOKING SLIP*\n` +
+        `Booking Ref ID: ${refId}\n` +
+        `Program: ${PORTAL_CONFIG.programDates}\n` +
+        `Tutor: ${PORTAL_CONFIG.instructorName}\n` +
+        `------------------------------------------\n` +
+        `👤 *Student:* ${studentName} (${studentClass})\n` +
+        `📱 *Contact Phone:* ${whatsappPhone}\n` +
+        `📚 *Subject(s):* ${calc.subjectNames.join(', ')}\n` +
+        `💻 *Mode:* ${calc.modeLabel}\n` +
+        `🗓️ *Duration/Package:* ${calc.planLabel}\n` +
+        `📅 *Preferred Start Date:* ${startDate}\n` +
+        `------------------------------------------\n` +
+        `💰 *Total Payable Fee:* ${formatUGX(calc.totalFee)}\n` +
+        `📲 *Payment Numbers (Ssenyange Julius):*\n` +
+        `   • MTN MoMo: 0764 455 222\n` +
+        `   • Airtel Money: 0701 900 522\n\n` +
+        `Hello Tr. Zaza, I have reserved this slot and am ready to confirm payment & receive my class link.`
+      );
+    }
+
+    // Handle Form Submission -> Show Printable Receipt Modal & Launch WhatsApp
+    function handleBookingSubmit(e) {
+      e.preventDefault();
+      const calc = calculateTotal();
+      if (calc.subjectCount === 0) {
+        document.getElementById('subjectError').classList.remove('hidden');
+        showToast('Please select at least one subject first.');
+        return;
+      }
+
+      const randomNum = Math.floor(1000 + Math.random() * 9000);
+      const refId = `ZAZA-2026-${randomNum}`;
+      const receiptText = buildBookingReceipt(refId);
+
+      // Populate Modal
+      document.getElementById('modalRefId').textContent = refId;
+      document.getElementById('modalReceiptText').textContent = receiptText;
+
+      // Pre-filled WhatsApp Link (256764455222)
+      const waUrl = `https://wa.me/${PORTAL_CONFIG.whatsappNumber}?text=${encodeURIComponent(receiptText)}`;
+      document.getElementById('modalWhatsappBtn').href = waUrl;
+
+      // Show Modal
+      const modal = document.getElementById('confirmationModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+
+      // Attempt opening WhatsApp in a new tab directly for seamless mobile/desktop UX
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('confirmationModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function copyModalReceipt() {
+      const text = document.getElementById('modalReceiptText').textContent;
+      copyTextToClipboard(text, 'Booking receipt copied to clipboard!');
+    }
+
+    // Download Receipt as a Text File
+    function downloadReceiptTxt() {
+      const refId = document.getElementById('modalRefId').textContent;
+      const text = document.getElementById('modalReceiptText').textContent;
+      const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${refId}-Receipt.txt`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Booking receipt downloaded!');
+    }
+  </script>
+</body>
+</html>
